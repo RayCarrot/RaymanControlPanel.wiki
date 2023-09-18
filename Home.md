@@ -1,0 +1,1 @@
+Welcome to the Rayman Control Panel wiki!
