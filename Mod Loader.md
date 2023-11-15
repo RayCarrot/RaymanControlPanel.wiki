@@ -57,7 +57,7 @@ This is the unique identifier for this mod. It can be any text, but make sure it
     "RaymanArena_Win32"
 ]
 ```
-These are the games within the Rayman Control Panel which this mod can be installed to. Each game is identified using the internal game id in the app. See [this list](/Game%20Ids.md) for an up to date list on all available ids.
+These are the games within the Rayman Control Panel which this mod can be installed to. Each game is identified using the internal game id in the app. See [this list](Game-Ids) for an up to date list on all available ids.
 
 #### format
 ```json
