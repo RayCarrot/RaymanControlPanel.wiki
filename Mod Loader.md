@@ -26,7 +26,8 @@ One this is done you'll be able to install mods directly from the GameBanana web
 [[/images/mod_loader/one_click_install.png|The download options for a mod on GameBanana]]
 
 ### Mod priority
-[[/images/mod_loader/reorder_mods.png|Reordering an installed mod]|
+[[/images/mod_loader/reorder_mods.png|Reordering an installed mod]]
+
 Installed mods can be reordered by drag-dropping them. Doing so will change their priority for if there are file conflicts. The higher up a mod is in the list, the higher priority it will have. By viewing the current file changes you can see from which mods each change comes from, and if it overrides changes from other mods.
 
 [[/images/mod_loader/overriden_mods.png|Showing overridden mod changes]]
