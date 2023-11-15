@@ -121,7 +121,7 @@ Optionally keep a changelog here for the different versions of your mod. The ver
     }
 ]
 ```
-If you want your mod to modify files within archives then those have to be specified here. The id is the internal archive type id Rayman Control Panel uses. See [this list](wiki/Archive-Ids) for an up to date list on all available ids.
+If you want your mod to modify files within archives then those have to be specified here. The id is the internal archive type id Rayman Control Panel uses. See [this list](Archive-Ids) for an up to date list on all available ids.
 
 If an archive specified does not exist when installing the mod then the files in it will be ignored. Because of this it is not recommended to create mods which add files in archives which the user might not have. For example, in Rayman Legends the `patch_PC.ipk` is not there by default and should as such not be assumed to exist for the user. Adding files to it will also conflict with how the Rayman Control Panel handles mod priorities, so it should be avoided.
 
