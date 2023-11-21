@@ -215,5 +215,6 @@ Current these are the following games on GameBanana which are supported in the R
 - [Rayman Origins](https://gamebanana.com/games/5986)
 - [Rayman Legends](https://gamebanana.com/games/7400)
 - [Tonic Trouble](https://gamebanana.com/games/18937)
+- [Rayman 3 (GBA)](https://gamebanana.com/games/19456)
 
 In order for your mod to be able to be updated through the Rayman Control Panel you must specify a version number on the GameBanana mod page. This version number should match the version in the mod metadata.
