@@ -71,7 +71,7 @@ The format determines for which version of the Rayman Control Panel that the mod
 ```
 This is the mod name. Keep it short, but also clear what the mod does.
 
-#### 
+#### description
 ```json
 "description": "My mod description"
 ```
@@ -95,7 +95,7 @@ Optionally include a link to a website for the mod, such as a GitHub repo, a Gam
 ```
 The current version. It must be in the format of `Major.Minor.Revision` where each value is a number. This is used for update checks, so make sure to update this whenever you update the mod!
 
-#### 
+#### changelog
 ```json
 "changelog": [
     {
