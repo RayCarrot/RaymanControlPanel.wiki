@@ -214,6 +214,8 @@ Current these are the following games on GameBanana which are supported in the R
 - [Rayman Raving Rabbids](https://gamebanana.com/games/18586)
 - [Rayman Origins](https://gamebanana.com/games/5986)
 - [Rayman Legends](https://gamebanana.com/games/7400)
+- [Rayman Jungle Run](https://gamebanana.com/games/19728)
+- [Rayman Fiesta Run](https://gamebanana.com/games/19729)
 - [Tonic Trouble](https://gamebanana.com/games/18937)
 - [Rayman 3 (GBA)](https://gamebanana.com/games/19456)
 
