@@ -154,7 +154,7 @@ Delta patches are created in the `Patch Creator` by clicking on 'Create delta fi
 If the game you're creating the mod for only consists of a single file, such as a ROM-based game or one with only a single .exe file, then the delta file should be named `game.delta`.
 
 #### UBIART-LOC
-**Availability:** Rayman Legends.
+**Availability:** Rayman Origins and Rayman Legends.
 
 This module allows you to add or replace strings in the game's localization. It is recommended using this module if you want to edit the text in the game since it then allows multiple text mods to be stacked.
 
@@ -162,33 +162,7 @@ Each language you want to modify is specified by a .txt file with its language c
 
 For example, say you want to modify the text "New game" in the main menu. The first step is to find the id for it. If you go the `Utilities` page in the Rayman Control Panel you can convert the game's localization file to a JSON file. Reading that you'll find that the id is `4620`. You can then in your mod create a file named `en-US.txt` where you write `4620=My custom text`. Applying the mod will now replace the text "New game" with "My custom text" when playing in English.
 
-These are the following languages codes, in order:
-```
-en-US
-fr-FR
-ja-JP
-de-DE
-es-ES
-it-IT
-ko-KR
-zh-TW
-pt-PT
-zh-CN
-pl-PL
-ru-RU
-nl-NL
-da-DK
-nb-NO
-sv-SE
-fi-FI
-pt-BR
-ms-MY
-id-ID
-tr-TR
-ar-SA
-ta-IN
-th-TH
-```
+You can view the available language codes and their corresponding values [here](UbiArt-Language-Codes).
 
 ### Publishing your mod
 Once you're done creating your mod you simply have to compress its files to a supported archive format. Currently these formats are supported:
