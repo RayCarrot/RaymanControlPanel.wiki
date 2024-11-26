@@ -183,8 +183,9 @@ These are the following requirements for a mod published to GameBanana showing u
 
 Current these are the following games on GameBanana which are supported in the Rayman Control Panel. If a game you wish to publish a mod for is not supported in the Rayman Control Panel then please contact me, or open an issue, and I will add it:
 - [Rayman 2](https://gamebanana.com/games/6244)
-- [Rayman 3](https://gamebanana.com/games/6188)
+- [Rayman 2 (Beta)](https://gamebanana.com/games/21335)
 - [Rayman Arena](https://gamebanana.com/games/8592)
+- [Rayman 3](https://gamebanana.com/games/6188)
 - [Rayman Raving Rabbids](https://gamebanana.com/games/18586)
 - [Rayman Origins](https://gamebanana.com/games/5986)
 - [Rayman Legends](https://gamebanana.com/games/7400)
