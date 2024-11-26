@@ -173,7 +173,7 @@ Once you're done creating your mod you simply have to compress its files to a su
 ### Dealing with legacy .gp patches
 Prior to version 14.0 the Rayman Control Panel supported game patches in the form of `.gp` files. These files can still be added as mods in the new mod loader and work the same as before. However the tool to create new patches has been removed in favor of the new mod format. If you have an old patch you want to update then it is recommended using the `Mod Creator` to convert your patch into a mod. Then you can modify it and publish it as a mod.
 
-### Public to GameBanana
+### Publish to GameBanana
 The recommended place to publish mods to is [GameBanana](https://gamebanana.com). Mods published here will automatically appear as downloadable mods in the Rayman Control Panel.
 
 These are the following requirements for a mod published to GameBanana showing up in the Rayman Control Panel:
