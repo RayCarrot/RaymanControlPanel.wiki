@@ -61,9 +61,16 @@ These are the games within the Rayman Control Panel which this mod can be instal
 
 #### format
 ```json
-"format": 0
+"format": 1
 ```
 The format determines for which version of the Rayman Control Panel that the mod was made for, and thus which features it supports. New features may require a higher format version, but then that mod won't work on older versions of the Rayman Control Panel.
+
+#### min_app_version
+*Requires format version 1 or higher*
+```json
+"min_app_version": "14.3.0"
+```
+Optionally set a minimum version of the Rayman Control Panel which the mod requires to install.
 
 #### name
 ```json
@@ -124,6 +131,38 @@ Optionally keep a changelog here for the different versions of your mod. The ver
 If you want your mod to modify files within archives then those have to be specified here. The id is the internal archive type id Rayman Control Panel uses. See [this list](Archive-Ids) for an up to date list on all available ids.
 
 If an archive specified does not exist when installing the mod then the files in it will be ignored. Because of this it is not recommended to create mods which add files in archives which the user might not have. For example, in Rayman Legends the `patch_PC.ipk` is not there by default and should as such not be assumed to exist for the user. Adding files to it will also conflict with how the Rayman Control Panel handles mod priorities, so it should be avoided.
+
+#### dependencies
+```json
+"dependencies": [
+    {
+        "ids": [
+            "RaymanOrigins.LoadlessOrigins.Steam",
+            "RaymanOrigins.LoadlessOrigins.Uplay"
+        ],
+        "name": "Loadless Origins",
+        "sort": 0,
+        "source_id": "GameBanana",
+        "source_data": {
+            "mod_id": 618641
+        }
+    },
+    {
+        "ids": [
+            "86256503-f4cd-4724-acac-cc8e583cedf5"
+        ],
+        "name": "High Quality Videos",
+        "sort": 0,
+        "source_id": "GameBanana",
+        "source_data": {
+            "mod_id": 480156
+        }
+    }
+]
+```
+Optionally you can list other mods as dependencies, making them automatically get installed together with this mod. This is useful if your mod relies on other mods to work.
+
+Above is an example on how to define a dependency for the mods `Loadless Origins` and `High Quality Videos`. For the first one it has two possible versions, either of which can be used. The sorting is optionally used to define if it has to be ordered after or before the main mod, and should otherwise be kept at 0. Then the GameBanana mod ID has to be set in order for it to be automatically installed. You can get this ID from the mod page URL. For example the URL might be `https://gamebanana.com/mods/480156`, in which case `480156` is the ID.
 
 ### Thumbnail
 A thumbnail can be added to the mod by adding it as a file named `thumbnail.png`. The recommended image size is 128x128.
