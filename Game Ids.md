@@ -57,6 +57,9 @@
 | RaymanGardenPLUS_Win32 | Rayman Garden PLUS | Desktop (Win32)
 | GloboxMoment_Win32 | Globox Moment | Desktop (Win32)
 | RaymanTheDreamersBoundary_Win32 | Rayman: The Dreamer's Boundary | Desktop (Win32)
+| RaymanLumoGrams_Demo_Win32 | Rayman Lum'o'Grams Demo | Desktop (Win32)
+| Rayman3HavocReignited_Win32 | Rayman 3 Havoc Reignited | Desktop (Win32)
+| Rayman2Redreamed_Demo_Win32 | Rayman 2: Redreamed Demo | Desktop (Win32)
 | Rayman1Minigames_Win32 | Rayman Minigames | Desktop (Win32)
 | RaymanEdutainmentEdu_MsDos | Rayman Junior - Math and Language with Rayman (Edu) | MS-DOS
 | RaymanEdutainmentQui_MsDos | Rayman Junior - Language with Rayman (Quiz) | MS-DOS
