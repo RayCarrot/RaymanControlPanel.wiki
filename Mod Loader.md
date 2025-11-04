@@ -144,7 +144,8 @@ If an archive specified does not exist when installing the mod then the files in
         "sort": 0,
         "source_id": "GameBanana",
         "source_data": {
-            "mod_id": 618641
+            "mod_id": 618641,
+            "file_id": null
         }
     },
     {
@@ -155,14 +156,15 @@ If an archive specified does not exist when installing the mod then the files in
         "sort": 0,
         "source_id": "GameBanana",
         "source_data": {
-            "mod_id": 480156
+            "mod_id": 480156,
+            "file_id": 1264336
         }
     }
 ]
 ```
 Optionally you can list other mods as dependencies, making them automatically get installed together with this mod. This is useful if your mod relies on other mods to work.
 
-Above is an example on how to define a dependency for the mods `Loadless Origins` and `High Quality Videos`. For the first one it has two possible versions, either of which can be used. The sorting is optionally used to define if it has to be ordered after or before the main mod, and should otherwise be kept at 0. Then the GameBanana mod ID has to be set in order for it to be automatically installed. You can get this ID from the mod page URL. For example the URL might be `https://gamebanana.com/mods/480156`, in which case `480156` is the ID.
+Above is an example on how to define a dependency for the mods `Loadless Origins` and `High Quality Videos`. For the first one it has two possible versions, either of which can be used. The sorting is optionally used to define if it has to be ordered after or before the main mod, and should otherwise be kept at 0. Then the GameBanana mod ID has to be set in order for it to be automatically installed. You can get this ID from the mod page URL. For example the URL might be `https://gamebanana.com/mods/480156`, in which case `480156` is the ID. You can also optionally specify a file ID if it should default to downloading a specific mod file.
 
 ### Thumbnail
 A thumbnail can be added to the mod by adding it as a file named `thumbnail.png`. The recommended image size is 128x128.
