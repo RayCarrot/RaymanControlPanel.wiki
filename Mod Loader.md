@@ -176,6 +176,25 @@ When adding files to your mod they must be added inside of a module folder. The 
 
 The file structure of each module is different, although usually they involve placing files in the same structure of the original game. For example, if you want a file to end up as `Data\Data.bin` in the game then you must create a `Data` folder and place the file, named `Data.bin`, inside of there. If a file will be placed inside of an archive then the archive file should be created as a folder. Just make sure its specified in the metadata first!
 
+Example for Rayman Origins:
+
+```
+├───metadata.jsonc
+├───thumbnail.png
+└───files
+    └── added_files
+        └── GameData
+            └── bundle_PC.ipk
+                └── itf_cooked
+                    └── pc
+                        └── actor
+                            └── playablecharacter
+                                └── rayman
+                                    └── animation
+                                        ├── rayman_a1.tga.ckd
+                                        └── rayman_a2.tga.ckd
+```
+
 The available modules are described below.
 
 #### FILES
