@@ -223,6 +223,8 @@ These are the following requirements for a mod published to GameBanana showing u
 - It must be published under the correct game.
 
 Current these are the following games on GameBanana which are supported in the Rayman Control Panel. If a game you wish to publish a mod for is not supported in the Rayman Control Panel then please contact me, or open an issue, and I will add it:
+- [Rayman 1](https://gamebanana.com/games/21305)
+- [Rayman Advance](https://gamebanana.com/games/23876)
 - [Rayman 2](https://gamebanana.com/games/6244)
 - [Rayman 2 (Beta)](https://gamebanana.com/games/21335)
 - [Rayman Arena](https://gamebanana.com/games/8592)
@@ -233,6 +235,9 @@ Current these are the following games on GameBanana which are supported in the R
 - [Rayman Jungle Run](https://gamebanana.com/games/19728)
 - [Rayman Fiesta Run](https://gamebanana.com/games/19729)
 - [Tonic Trouble](https://gamebanana.com/games/18937)
+- [Rayman Redemption](https://gamebanana.com/games/20873)
+- [Rayman (GBC)](https://gamebanana.com/games/23858)
 - [Rayman 3 (GBA)](https://gamebanana.com/games/19456)
+- [Rayman Raving Rabbids (GBA)](https://gamebanana.com/games/23880)
 
 In order for your mod to be able to be updated through the Rayman Control Panel you must specify a version number on the GameBanana mod page. This version number should match the version in the mod metadata.
