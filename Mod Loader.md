@@ -254,6 +254,7 @@ Current these are the following games on GameBanana which are supported in the R
 - [Rayman Jungle Run](https://gamebanana.com/games/19728)
 - [Rayman Fiesta Run](https://gamebanana.com/games/19729)
 - [Tonic Trouble](https://gamebanana.com/games/18937)
+- [Tonic Trouble (GBC)](https://gamebanana.com/games/24154)
 - [Rayman Redemption](https://gamebanana.com/games/20873)
 - [Rayman (GBC)](https://gamebanana.com/games/23858)
 - [Rayman 3 (GBA)](https://gamebanana.com/games/19456)
