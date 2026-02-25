@@ -4,8 +4,12 @@
 | Rayman1_Demo_19951204_MsDos | Rayman Demo (1995/12/04) | MS-DOS
 | Rayman1_Demo_19951207_MsDos | Rayman Demo (1995/12/07) | MS-DOS
 | Rayman1_Demo_19960215_MsDos | Rayman Demo (1996/02/15) | MS-DOS
+| Rayman1_Jaguar | Rayman | Atari Jaguar
+| Rayman1_Prototype_Jaguar | Rayman Prototype | Atari Jaguar
+| Rayman1_Demo_Jaguar | Rayman Demo | Atari Jaguar
 | Rayman1_Ps1 | Rayman | PlayStation
 | Rayman1_Gba | Rayman Advance | Game Boy Advance
+| Rayman30thAnniversaryEdition_Win32 | Rayman 30th Anniversary Edition | Desktop (Win32)
 | RaymanDesigner_MsDos | Rayman Designer | MS-DOS
 | RaymanGold_Demo_19970930_MsDos | Rayman Gold Demo (1997/09/30) | MS-DOS
 | RaymanByHisFans_MsDos | Rayman by his Fans | MS-DOS
@@ -22,12 +26,14 @@
 | RaymanRush_Ps1 | Rayman Rush | PlayStation
 | RaymanM_Ps2 | Rayman M | PlayStation 2
 | RaymanArena_Ps2 | Rayman Arena | PlayStation 2
+| RaymanArena_GameCube | Rayman Arena | GameCube
 | Rayman3_Win32 | Rayman 3 | Desktop (Win32)
 | Rayman3_Demo_20021004_Win32 | Rayman 3 Demo (2002/10/04) | Desktop (Win32)
 | Rayman3_Demo_20021021_Win32 | Rayman 3 Demo (2002/10/21) | Desktop (Win32)
 | Rayman3_Demo_20021210_Win32 | Rayman 3 Demo (2002/12/10) | Desktop (Win32)
 | Rayman3_Demo_20030108_Win32 | Rayman 3 Demo (2003/01/08) | Desktop (Win32)
 | Rayman3_Demo_20030129_Win32 | Rayman 3 Demo (2003/01/29) | Desktop (Win32)
+| Rayman3_GameCube | Rayman 3 | GameCube
 | Rayman3_Ps2 | Rayman 3 | PlayStation 2
 | RaymanOrigins_Win32 | Rayman Origins | Desktop (Win32)
 | RaymanLegends_Win32 | Rayman Legends | Desktop (Win32)
