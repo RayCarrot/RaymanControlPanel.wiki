@@ -66,6 +66,7 @@
 | RaymanLumoGrams_Demo_Win32 | Rayman Lum'o'Grams Demo | Desktop (Win32)
 | Rayman3HavocReignited_Win32 | Rayman 3 Havoc Reignited | Desktop (Win32)
 | Rayman2Redreamed_Demo_Win32 | Rayman 2: Redreamed Demo | Desktop (Win32)
+| RaymanMysteryOfPolokus_Win32 | Rayman Mystery of Polokus | Desktop (Win32)
 | Rayman1Minigames_Win32 | Rayman Minigames | Desktop (Win32)
 | RaymanEdutainmentEdu_MsDos | Rayman Junior - Math and Language with Rayman (Edu) | MS-DOS
 | RaymanEdutainmentQui_MsDos | Rayman Junior - Language with Rayman (Quiz) | MS-DOS
