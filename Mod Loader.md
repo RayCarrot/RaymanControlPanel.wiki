@@ -133,6 +133,7 @@ If you want your mod to modify files within archives then those have to be speci
 If an archive specified does not exist when installing the mod then the files in it will be ignored. Because of this it is not recommended to create mods which add files in archives which the user might not have. For example, in Rayman Legends the `patch_PC.ipk` is not there by default and should as such not be assumed to exist for the user. Adding files to it will also conflict with how the Rayman Control Panel handles mod priorities, so it should be avoided.
 
 #### dependencies
+*Requires format version 1 or higher*
 ```json
 "dependencies": [
     {
@@ -223,6 +224,8 @@ Each language you want to modify is specified by a .txt file with its language c
 For example, say you want to modify the text "New game" in the main menu. The first step is to find the id for it. If you go the `Utilities` page in the Rayman Control Panel you can convert the game's localization file to a JSON file. Reading that you'll find that the id is `4620`. You can then in your mod create a file named `en-US.txt` where you write `4620=My custom text`. Applying the mod will now replace the text "New game" with "My custom text" when playing in English.
 
 You can view the available language codes and their corresponding values [here](UbiArt-Language-Codes).
+
+Starting from version 14.4.0 you can now also modify the localized audio file names, which is useful when adding new strings to Rayman Origins. To do this, create a file named `audio.txt` and define the audio file names the same way as the strings, for example: `4480=MUR@4480.wav`. You can also optionally set the volume value by appending a vertical bar followed by the value, for example: `4480=MUR@4480.wav|-10`. If no volume value is specified then it will default to -10, which is what the majority of sounds use.
 
 ### Publishing your mod
 Once you're done creating your mod you simply have to compress its files to a supported archive format. Currently these formats are supported:
