@@ -227,6 +227,26 @@ You can view the available language codes and their corresponding values [here](
 
 Starting from version 14.4.0 you can now also modify the localized audio file names, which is useful when adding new strings to Rayman Origins. To do this, create a file named `audio.txt` and define the audio file names the same way as the strings, for example: `4480=MUR@4480.wav`. You can also optionally set the volume value by appending a vertical bar followed by the value, for example: `4480=MUR@4480.wav|-10`. If no volume value is specified then it will default to -10, which is what the majority of sounds use.
 
+Starting from version 14.5.0 you can now specify linebreaks by using `\n`.
+
+#### 30TH-DOS-MUSIC
+**Availability:** Rayman 30th Anniversary Edition.
+
+This module allows you to replace the MP3 audio tracks in the MS-DOS versions, automatically updating the boot save-states with the new audio track sizes. The modified MP3 files can be placed in one of the following 4 folders:
+- rayman
+- raykit
+- rayfan
+- ray60
+
+The MP3 files should have their names formatted as `trackXX.mp3` where XX is the track number. So for example track 2 should be named `track02.mp3`. New tracks can be added, but it's important to not skip any track numbers then.
+
+#### BAKESALE-RESOURCES
+**Availability:** Rayman 30th Anniversary Edition.
+
+This module allows you to replace individual files within sprite and sound resources. The folder structure should match that of the game, so for example if you want to replace the sprite `game_thumbnails\ps1.png` in the resource file `sprites\ui.sprite` in the archive `assets.pie` then the full path would be `assets.pie\sprites\ui.sprite\game_thumbnails\ps1.png`. Some files may not have names specified, in which case you can place them in a folder named `_unnamed` where the filename is the hash in hex, so for example `_unnamed\6D38A038.png`.
+
+When replacing sprites the image dimensions have to be kept the same. For audio files the size can be changed freely.
+
 ### Publishing your mod
 Once you're done creating your mod you simply have to compress its files to a supported archive format. Currently these formats are supported:
 - .zip
@@ -246,6 +266,7 @@ These are the following requirements for a mod published to GameBanana showing u
 
 Current these are the following games on GameBanana which are supported in the Rayman Control Panel. If a game you wish to publish a mod for is not supported in the Rayman Control Panel then please contact me, or open an issue, and I will add it:
 - [Rayman 1](https://gamebanana.com/games/21305)
+- [Rayman 30th Anniversary Edition](https://gamebanana.com/games/24267)
 - [Rayman Advance](https://gamebanana.com/games/23876)
 - [Rayman 2](https://gamebanana.com/games/6244)
 - [Rayman 2 (Beta)](https://gamebanana.com/games/21335)

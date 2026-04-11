@@ -1,5 +1,6 @@
 | Id | Game | Platform |
 |---|---|---|
+| Rayman1_Prototype_Snes | Rayman Prototype | Super Nintendo Entertainment System
 | Rayman1_MsDos | Rayman | MS-DOS
 | Rayman1_Demo_19951204_MsDos | Rayman Demo (1995/12/04) | MS-DOS
 | Rayman1_Demo_19951207_MsDos | Rayman Demo (1995/12/07) | MS-DOS
